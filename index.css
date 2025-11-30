@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Agriculture Green Theme */
+    --background: 120 20% 98%;
+    --foreground: 122 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 122 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 122 30% 15%;
+
+    /* Primary - Agriculture Green #2E7D32 */
+    --primary: 122 46% 34%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Light Green #A5D6A7 */
+    --secondary: 122 39% 74%;
+    --secondary-foreground: 122 46% 20%;
+
+    /* Muted */
+    --muted: 120 20% 94%;
+    --muted-foreground: 122 15% 40%;
+
+    /* Accent - Earth Brown #8D6E63 */
+    --accent: 16 18% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success - Bright Green */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning - Amber */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 10%;
+
+    --border: 120 20% 88%;
+    --input: 120 20% 88%;
+    --ring: 122 46% 34%;
+
+    --radius: 0.75rem;
+
+    /* Custom Agriculture Colors */
+    --agri-green-dark: 122 46% 28%;
+    --agri-green: 122 46% 34%;
+    --agri-green-light: 122 39% 74%;
+    --agri-green-pale: 122 35% 92%;
+    --agri-brown: 16 18% 47%;
+    --agri-brown-light: 16 25% 75%;
+    --agri-cream: 40 30% 96%;
+    --agri-gold: 45 80% 50%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(122 46% 34%) 0%, hsl(122 46% 45%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(122 35% 92%) 0%, hsl(0 0% 100%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(120 20% 98%) 100%);
+    --gradient-earth: linear-gradient(135deg, hsl(16 18% 47%) 0%, hsl(16 25% 60%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(122 30% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(122 30% 15% / 0.08), 0 2px 4px -2px hsl(122 30% 15% / 0.05);
+    --shadow-lg: 0 10px 15px -3px hsl(122 30% 15% / 0.08), 0 4px 6px -4px hsl(122 30% 15% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(122 30% 15% / 0.1), 0 8px 10px -6px hsl(122 30% 15% / 0.05);
+    --shadow-glow: 0 0 20px hsl(122 46% 34% / 0.2);
+
+    /* Sidebar */
+    --sidebar-background: 122 30% 12%;
+    --sidebar-foreground: 120 20% 90%;
+    --sidebar-primary: 122 46% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 122 30% 18%;
+    --sidebar-accent-foreground: 120 20% 90%;
+    --sidebar-border: 122 30% 20%;
+    --sidebar-ring: 122 46% 50%;
+  }
+
+  .dark {
+    --background: 122 30% 8%;
+    --foreground: 120 20% 95%;
+
+    --card: 122 30% 12%;
+    --card-foreground: 120 20% 95%;
+
+    --popover: 122 30% 12%;
+    --popover-foreground: 120 20% 95%;
+
+    --primary: 122 46% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 122 30% 20%;
+    --secondary-foreground: 120 20% 90%;
+
+    --muted: 122 30% 15%;
+    --muted-foreground: 120 15% 60%;
+
+    --accent: 16 25% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 122 30% 18%;
+    --input: 122 30% 18%;
+    --ring: 122 46% 50%;
+
+    --agri-green-pale: 122 30% 15%;
+    --agri-cream: 122 30% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .agri-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232E7D32' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .leaf-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath fill='%232E7D32' fill-opacity='0.03' d='M40 0c5.5 0 10 4.5 10 10s-10 20-10 20S30 15.5 30 10 34.5 0 40 0zm0 60c5.5 0 10 4.5 10 10s-10 20-10 20-10-14.5-10-20 4.5-10 10-10z'/%3E%3C/svg%3E");
+  }
+
+  .grain-texture {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-hero {
+    background-image: var(--gradient-hero);
+  }
+
+  .bg-gradient-earth {
+    background-image: var(--gradient-earth);
+  }
+
+  .shadow-agri {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-grow {
+    animation: grow 0.5s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes grow {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.animate-slide-up-delay-1 {
+  animation: slideUp 0.5s ease-out 0.1s forwards;
+  opacity: 0;
+}
+
+.animate-slide-up-delay-2 {
+  animation: slideUp 0.5s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.animate-slide-up-delay-3 {
+  animation: slideUp 0.5s ease-out 0.3s forwards;
+  opacity: 0;
+}
